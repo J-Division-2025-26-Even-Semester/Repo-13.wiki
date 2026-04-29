@@ -57,3 +57,18 @@ ASSEMBLY 2.0
 
 <img width="841" height="620" alt="image" src="https://github.com/user-attachments/assets/efb413c9-d2e2-4c9e-a652-eb1907c2d381" />
 
+FINAL MODEL
+
+<img width="596" height="605" alt="image" src="https://github.com/user-attachments/assets/4331c400-8aad-4c60-bdee-d7da67f1c4ea" />
+
+
+**CIRCUIT CONNECTION**
+
+<img width="1269" height="772" alt="image" src="https://github.com/user-attachments/assets/bda2db71-fcce-41ca-b9c2-195c9e2716eb" />
+
+**FLOW CHART**
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/b5e0a375-c391-4539-9b10-6fcc6b427df4" />
+
+**BILL OF MATERIALS**
+
