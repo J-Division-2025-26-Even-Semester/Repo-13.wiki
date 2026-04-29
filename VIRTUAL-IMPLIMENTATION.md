@@ -57,7 +57,7 @@
 FINAL MODEL
 
 
-<img width="1227" height="831" alt="image" src="https://github.com/user-attachments/assets/d1ce3d36-70e6-45a1-b513-a27149b087d2" />
+<img width="768" height="714" alt="image" src="https://github.com/user-attachments/assets/45e831b2-c930-4bdb-8d24-b24a92e126e7" />
 
 
 **CIRCUIT CONNECTION**
