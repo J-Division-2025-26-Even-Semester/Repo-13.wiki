@@ -49,9 +49,6 @@
 
 <img width="845" height="799" alt="image" src="https://github.com/user-attachments/assets/c0c7eea8-7373-46a0-8094-a81bb95ae13b" />
 
-ASSEMBLY 2.0
-
-<img width="768" height="714" alt="image" src="https://github.com/user-attachments/assets/6ab5a534-0e09-4a8a-8304-aa0e0bb49cce" />
 
 2.06 FOOD DISPENSER
 
@@ -59,7 +56,8 @@ ASSEMBLY 2.0
 
 FINAL MODEL
 
-<img width="596" height="605" alt="image" src="https://github.com/user-attachments/assets/4331c400-8aad-4c60-bdee-d7da67f1c4ea" />
+
+<img width="1227" height="831" alt="image" src="https://github.com/user-attachments/assets/d1ce3d36-70e6-45a1-b513-a27149b087d2" />
 
 
 **CIRCUIT CONNECTION**
