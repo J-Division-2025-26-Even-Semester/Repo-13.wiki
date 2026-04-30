@@ -1,5 +1,5 @@
 
-   Objective
+ **  Objective**
 
 1  Provide the correct amount of feed at the right time
 
@@ -8,7 +8,7 @@
 3  Improve fish health through consistent feeding
 
 
- Function
+ **Function**
 
 1  Automatically dispense food at scheduled times
 
@@ -24,7 +24,7 @@
 
 7  Operate with a proper control mechanism
 
- Constraint
+ **Constraint**
 
 1  Must be compact to fit on an aquarium
 
