@@ -9,6 +9,7 @@
 
 
  Function
+
 1  Automatically dispense food at scheduled times
 
 2  Measure and control the amount of feed released
@@ -24,6 +25,7 @@
 7  Operate with a proper control mechanism
 
  Constraint
+
 1  Must be compact to fit on an aquarium
 
 2 Should operate using low-voltage power
