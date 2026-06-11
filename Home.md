@@ -24,7 +24,7 @@
 
 ### **https://github.com/J-Division-2025-26-Even-Semester/Repo-13/wiki/6.-VIRTUAL-IMPLEMENTATION**
 
-## ** 7.PHYSICAL IMPLEMENTATION**
+## **7.PHYSICAL IMPLEMENTATION**
 
 ### **https://github.com/J-Division-2025-26-Even-Semester/Repo-13/wiki/7.-PHYSICAL-IMPLEMENTATION**
 
